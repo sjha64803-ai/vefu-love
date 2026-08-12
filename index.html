@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Vefu ❤️</title>
+<style>
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:#65183c;background:linear-gradient(180deg,#ffd9e8,#ffc2da 55%,#ffe0ed);overflow-x:hidden}
+nav{position:sticky;top:0;z-index:10;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;background:#ffd7e7dd;backdrop-filter:blur(10px)}
+.logo{font-family:cursive;font-size:30px;font-weight:bold;color:#e51b6c}
+nav a{margin-left:14px;text-decoration:none;color:#65183c;font-weight:bold;font-size:13px}
+.hero{min-height:90vh;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;padding:55px 8%}
+h1{font-family:cursive;color:#e51b6c;font-size:clamp(70px,11vw,140px);line-height:.75;margin:10px 0}
+h2{font-family:cursive;color:#d71962;font-size:48px;margin:10px 0}
+p{font-size:18px;line-height:1.7}
+.btn{display:inline-block;border:0;border-radius:30px;padding:14px 25px;background:#e92f78;color:#fff;font-size:18px;font-weight:bold;cursor:pointer;box-shadow:0 10px 25px #c8175b55;text-decoration:none}
+.hero img{width:100%;max-width:460px;height:560px;object-fit:cover;border-radius:40px 40px 120px 120px;border:7px solid #fff;box-shadow:0 20px 50px #9c285044}
+section{max-width:1050px;margin:auto;padding:65px 6%}
+.title{text-align:center;font-family:cursive;font-size:52px;color:#d71962}
+.message,.reason,.song{background:#fff0f7cc;border:1px solid #fff;border-radius:28px;padding:30px;box-shadow:0 15px 40px #9c285022}
+.reasons{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}
+.reason{text-align:center}.reason b{display:block;font-size:22px;margin:10px 0}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gallery img{width:100%;height:330px;object-fit:cover;border-radius:25px;border:5px solid #fff;box-shadow:0 10px 25px #9c285033}
+.song{text-align:center}
+.song-icon{font-size:65px}.song-name{font-family:cursive;font-size:38px;color:#d71962}
+footer{text-align:center;padding:55px 20px;font-family:cursive;font-size:28px;color:#d71962}
+.heart{position:fixed;bottom:-30px;font-size:24px;animation:float 7s linear infinite;pointer-events:none;z-index:0}
+@keyframes float{0%{transform:translateY(0) rotate(0);opacity:0}10%{opacity:.8}100%{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@media(max-width:750px){
+nav .links{display:none}.hero{grid-template-columns:1fr;text-align:center}.hero p{margin-left:auto;margin-right:auto}
+.hero img{height:430px}.reasons{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">For Vefu ❤️</div>
+  <div class="links">
+    <a href="#home">Home</a><a href="#message">Message</a><a href="#memories">Memories</a><a href="#song">Our Song</a>
+  </div>
+</nav>
+
+<main id="home">
+<section class="hero">
+  <div>
+    <div style="font-size:20px">A little something from Satyam 💗</div>
+    <h1>For<br>Vefu</h1>
+    <h2>You mean the world to me.</h2>
+    <p>She means alot to me and I loveeeee her the mosttttt in the world and I will never stop loving her. ❤️</p>
+    <a class="btn" href="#message">I Love You 💕</a>
+  </div>
+  <div><img src="memory1.jpg" alt="Vefu"></div>
+</section>
+
+<section id="message">
+  <h2 class="title">A Little Message 💌</h2>
+  <div class="message">
+    <p>Vefu, you mean so much to me. No matter how many words I write, they could never fully explain how special you are to me.</p>
+    <p>I love you the mosttttt in the world, and I will never stop loving you. Thank you for being someone who makes my world brighter. 💗</p>
+    <p style="text-align:right;font-family:cursive;font-size:28px">— Satyam ❤️</p>
+  </div>
+</section>
+
+<section>
+  <h2 class="title">Reasons You're Special 🌸</h2>
+  <div class="reasons">
+    <div class="reason">💗<b>Your Smile</b>It makes everything feel brighter.</div>
+    <div class="reason">🌷<b>Your Heart</b>You are genuinely special to me.</div>
+    <div class="reason">✨<b>Your Presence</b>You make ordinary moments memorable.</div>
+    <div class="reason">🥰<b>Your Vibe</b>There is nobody quite like you.</div>
+    <div class="reason">❤️<b>Just You</b>You are my favorite person.</div>
+  </div>
+</section>
+
+<section id="memories">
+  <h2 class="title">Our Memories 📸</h2>
+  <div class="gallery">
+    <img src="memory1.jpg" alt="Memory 1">
+    <img src="memory2.jpg" alt="Memory 2">
+    <img src="memory3.jpg" alt="Memory 3">
+  </div>
+</section>
+
+<section id="song">
+  <h2 class="title">Our Song 🎵</h2>
+  <div class="song">
+    <div class="song-icon">🎶💗</div>
+    <div class="song-name">Golden Brown</div>
+    <p>The Stranglers</p>
+    <p>Tap below to listen to the song on Spotify.</p>
+    <a class="btn" href="https://open.spotify.com/track/0UIXJe4X0RAHXjNg3kdPdw" target="_blank">▶ Play Our Song</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  Always and forever in my heart. ❤️<br>
+  Made with love by Satyam for Vefu 🌸
+</footer>
+
+<script>
+for(let i=0;i<18;i++){
+  const h=document.createElement('div');
+  h.className='heart'; h.textContent=Math.random()>.5?'❤️':'💗';
+  h.style.left=(Math.random()*100)+'vw';
+  h.style.animationDelay=(Math.random()*7)+'s';
+  h.style.animationDuration=(5+Math.random()*5)+'s';
+  document.body.appendChild(h);
+}
+</script>
+</body>
+</html>
